@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "assimp",
+    "glew",
+    "glfw3",
+    "glm",
+    "sdl2",
+    "stb"
+  ]
+}

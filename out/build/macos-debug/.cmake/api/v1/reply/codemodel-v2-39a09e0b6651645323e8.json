@@ -1,0 +1,87 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CIS455v2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "opengl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-opengl-Debug-ca3c1130f252a4de8cc0.json",
+					"name" : "opengl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rasterization::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rasterization-Debug-2617cd6321e00dc860f9.json",
+					"name" : "rasterization",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ray_tracing::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ray_tracing-Debug-a12515ce895890993f73.json",
+					"name" : "ray_tracing",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_dependencies-Debug-218dcb1ce3e48279b99a.json",
+					"name" : "test_dependencies",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug",
+		"source" : "/Users/zack/Developer/CIS455_FA25/CIS455v2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

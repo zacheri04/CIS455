@@ -1,0 +1,1 @@
+clang++ -std=gnu++14 -fcolor-diagnostics -fansi-escape-codes -g ./rasterization.cpp -I/opt/homebrew/include -I/opt/homebrew/include/SDL2 -I/opt/homebrew/include/GL -L/opt/homebrew/lib -lSDL2 -lGLEW -lglfw -lassimp -framework OpenGL -O && ./a.out

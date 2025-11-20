@@ -1,0 +1,15 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "C++ Debug (LLDB - CMake)",
+			"type": "lldb", // Changed from cppdbg to lldb
+			"request": "launch",
+			"program": "${command:cmake.launchTargetPath}",
+			"args": [],
+			"cwd": "${workspaceFolder}",
+			"stopOnEntry": false,
+			"terminal": "integrated" // optional, integrated terminal for input/output
+		}
+	]
+}

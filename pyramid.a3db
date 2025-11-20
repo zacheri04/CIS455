@@ -1,0 +1,12 @@
+vertex -1 -1 -1
+vertex 1 -1 -1
+vertex -1 -1 1
+vertex 1 -1 1
+vertex 0 1 0
+
+triangle 0 1 2 255 0 0
+triangle 1 2 3 0 0 255
+triangle 0 4 1 0 255 0
+triangle 1 4 3 255 255 0
+triangle 2 4 3 0 255 255
+triangle 2 4 0 255 255 255

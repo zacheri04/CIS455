@@ -1,0 +1,6 @@
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/test_dependencies.dir
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/rasterization.dir
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/ray_tracing.dir
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/opengl.dir
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/edit_cache.dir
+/Users/zack/Developer/CIS455_FA25/CIS455v2/out/build/macos-debug/CMakeFiles/rebuild_cache.dir

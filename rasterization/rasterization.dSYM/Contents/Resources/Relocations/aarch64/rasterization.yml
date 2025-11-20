@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/zack/Developer/CIS455_FA25/CIS455v2/rasterization/rasterization'
+relocations:     []
+...
